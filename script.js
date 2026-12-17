@@ -233,13 +233,13 @@
                         </g>
                     </svg>
                     <div class="pgx-kicker">OFFICIAL VIP ACCESS</div>
-                    <div class="pgx-welcome">Selamat Datang di <b>TRUBET777</b></div>
-                    <div class="pgx-lead"><span>TEMUKAN</span> <b>TRUBET777</b><br><span>DENGAN MUDAH</span></div>
-                    <a class="pgx-hero" aria-label="Hubungi TRUBET777 melalui LINE"><img alt="Naga merah dan hadiah TRUBET777" width="660" height="440"></a>
-                    <div class="pgx-search">Ketik di pencarian <b>TRUBET777</b></div>
+                    <div class="pgx-welcome">Selamat Datang di <b>NIKESLOT88</b></div>
+                    <div class="pgx-lead"><span>TEMUKAN</span> <b>NIKESLOT88</b><br><span>DENGAN MUDAH</span></div>
+                    <a class="pgx-hero" aria-label="Hubungi NIKESLOT88 melalui LINE"><img alt="Naga merah dan hadiah NIKESLOT88" width="660" height="440"></a>
+                    <div class="pgx-search">Ketik di pencarian <b>NIKESLOT88</b></div>
                     <div class="pgx-rule"></div>
                     <div class="pgx-buttons"></div>
-                    <p class="pgx-note">Hindari penipuan. Gunakan hanya tautan resmi <b>TRUBET777</b>.</p>
+                    <p class="pgx-note">Hindari penipuan. Gunakan hanya tautan resmi <b>NIKESLOT88</b>.</p>
                     <button type="button" id="pgx_copy_link_btn">${icon('copy')} Salin link pendaftaran</button>
                     <span class="pgx-status" id="pgx_copy_tooltip" role="status"></span>
                     <span class="pgx-gem" aria-hidden="true"></span>
@@ -266,11 +266,11 @@
         if (CONFIG.useOriginalImages) {
             const logo = new Image();
             logo.className = 'pgx-logo';
-            logo.alt = 'TRUBET777';
+            logo.alt = 'NIKESLOT88';
             logo.onload = () => find('.pgx-seal')?.replaceWith(logo);
             logo.src = resolveUrl(CONFIG.logoUrl);
             banner.addEventListener('error', showDragon, {once:true});
-            banner.alt = 'TRUBET777';
+            banner.alt = 'NIKESLOT88';
             banner.src = resolveUrl(CONFIG.bannerUrl);
         } else showDragon();
 
