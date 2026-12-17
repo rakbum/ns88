@@ -5,8 +5,8 @@
         paths: ['/'],
         delayShow: 1000,
         // Keep the WebP files beside script.js when hosting the popup.
-        logoUrl: 'trubet777_logo.webp',
-        bannerUrl: 'trubet777_banner.webp',
+        logoUrl: 'https://api2-bnj.imgnxb.com/images/ri6sixksw6i/logo_mobile_31182c2e-2dc3-4cf3-9607-441e05d3ac66_1796696216390.png',
+        bannerUrl: 'https://api2-bnj.imgnxb.com/images/ri6sixksw6i/id_cbm_7b42b027-637d-4c48-8af1-04977fb0c12d_1776997003047.jpg',
         links: {
             line: 'https://rebrand.ly/trubet777cs'
         },
