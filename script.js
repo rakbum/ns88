@@ -11,7 +11,7 @@
             line: 'https://rebrand.ly/trubet777cs'
         },
         frequency: 'every-load', // Options: 'every-load', 'once-per-session', 'once-per-day'
-        debugMode: false,              // Set to true to force show on local development
+        debugMode: true,              // Set to true to force show on local development
         officialDomain: 'https://trubet777.xyz/sign-up'
     };
 
