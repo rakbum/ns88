@@ -556,23 +556,6 @@
                             </a>
                         </div>
                         
-                        <div class="pgx-btn-grid" role="group" aria-label="ช่องทางด่วน">
-                            <!-- LINE BUTTON -->
-                            <a class="pgx-btn pgx-line" ${lineLink}>
-                                <div class="pgx-btn-icon-wrapper">
-                                    <svg class="pgx-btn-svg" viewBox="0 0 24 24" fill="currentColor">
-                                        <path d="M12 2C6.48 2 2 5.82 2 10.53c0 2.63 1.41 4.96 3.62 6.46-.1.61-.37 2.22-.42 2.53-.08.45.18.45.38.31.29-.2 4.14-2.81 4.54-3.07.61.17 1.25.26 1.88.26 5.52 0 10-3.82 10-8.53S17.52 2 12 2z"/>
-                                    </svg>
-                                </div>
-                                <div class="pgx-btn-text">
-                                    <span class="pgx-btn-title">LINE ทางการ 💬</span>
-                                    <span class="pgx-btn-sub">ติดต่อทีมดูแลสมาชิก<br>พร้อมให้ความช่วยเหลือทุกวันตลอด 24 ชั่วโมง</span>
-                                </div>
-                                <div class="pgx-btn-arrow" aria-hidden="true">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
-                                </div>
-                            </a>
-                        </div>
 
                         <!-- VERIFIED INFO CONTAINER -->
                         <div class="pgx-info-box" role="note">
